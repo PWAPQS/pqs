@@ -1,0 +1,20 @@
+# 构建产物
+build/
+out/
+*.class
+
+# 依赖（由 run.sh 首次运行时下载）
+.deps/
+
+# 本地 SQLite 数据库及 WAL 文件
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# 临时文件
+*.log
+*.part
+.DS_Store
